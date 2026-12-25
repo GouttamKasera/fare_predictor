@@ -1,6 +1,6 @@
 # 🚕 Jaipur Fair Fare Predictor
 
-A Machine Learning-based web application that estimates the fair fare for auto-rickshaws, e-rickshaws, and cycle rickshaws in Varanasi.
+A Machine Learning-based web application that estimates the fair fare for auto-rickshaws, e-rickshaws, and cycle rickshaws in Jaipur.
 
 The application helps tourists and local residents understand the estimated ride fare based on different ride conditions.
 
